@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snake Neon — escolha seu jogo</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: radial-gradient(ellipse at top, #141428 0%, #0a0a12 60%);
+    color: #eee; font-family: 'Courier New', monospace;
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; padding: 24px; gap: 28px;
+  }
+  h1 {
+    font-size: 34px; letter-spacing: 8px; text-align: center;
+    background: linear-gradient(90deg, #0ff, #b04cff, #ff0, #0ff);
+    background-size: 300% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 0 12px rgba(120,160,255,.6));
+    animation: shift 6s linear infinite;
+  }
+  @keyframes shift { to { background-position: 300% 0; } }
+  .games { display: grid; gap: 16px; width: 100%; max-width: 520px; }
+  a.game {
+    display: block; padding: 20px 24px; text-decoration: none; color: #eee;
+    border: 1px solid rgba(0,255,255,.4); border-radius: 12px;
+    background: rgba(255,255,255,.03); transition: all .15s;
+  }
+  a.game:hover { border-color: #0ff; box-shadow: 0 0 20px rgba(0,255,255,.4); transform: translateY(-2px); }
+  a.game h2 { font-size: 18px; margin-bottom: 6px; }
+  a.game p { font-size: 13px; color: #9ab; line-height: 1.5; }
+  footer { font-size: 12px; color: #667; text-align: center; }
+  footer a { color: #6ad; }
+</style>
+</head>
+<body>
+<h1>SNAKE NEON</h1>
+<div class="games">
+  <a class="game" href="snake-cubo-3d-online.html">
+    <h2>🧊 Snake Cubo 3D</h2>
+    <p>A cobrinha anda na superfície de um cubo. Portais, missões, modos de jogo, skins e highscores. Funciona no celular (swipe).</p>
+  </a>
+  <a class="game" href="snake-neon.html">
+    <h2>🐍 Snake Neon 2D</h2>
+    <p>A versão clássica em cartoon: frutas variadas, power-ups e obstáculos.</p>
+  </a>
+  <a class="game" href="snake-cubo-3d-offline.html">
+    <h2>📦 Snake Cubo 3D (offline)</h2>
+    <p>O mesmo jogo 3D com a biblioteca embutida — baixe o arquivo e jogue sem internet.</p>
+  </a>
+</div>
+<footer>HTML puro + Three.js · <a href="https://github.com/guilhermeafcunha/snake-cubo-3d">código no GitHub</a> · customize pelo bloco CONFIG de cada arquivo</footer>
+</body>
+</html>
